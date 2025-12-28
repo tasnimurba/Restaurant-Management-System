@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" style="-fx-background-color: #050505;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.restaurant.controller.MaxicanController">
+   <children>
+      <ImageView fitHeight="404.0" fitWidth="271.0" layoutX="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Ground-Beef-Tacos-9.jpg" />
+         </image>
+         <effect>
+            <ColorAdjust brightness="0.05" contrast="-0.02" hue="0.02" saturation="0.02" />
+         </effect>
+      </ImageView>
+      <Label layoutX="404.0" layoutY="62.0" text="Nachos especiales (bean)TK. 480" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="405.0" layoutY="103.0" text="Nachos especiales (beef)TK. 780" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="407.0" layoutY="150.0" text="Nachos especiales (Chicken)TK. 690" textAlignment="CENTER" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="407.0" layoutY="197.0" text="Quesadilla con FrijolesTK. 270" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="408.0" layoutY="283.0" text="Chips &amp; SalsaTK. 320" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="407.0" layoutY="242.0" text="GuacamoleTK. 880" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="409.0" layoutY="328.0" text="Taco saladTK. 720" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="410.0" layoutY="371.0" text="QuesadillaTK. 420" textFill="#fff2f2">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="45.0" fitWidth="52.0" layoutX="613.0" layoutY="324.0" onMouseClicked="#home" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images%20(1).png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

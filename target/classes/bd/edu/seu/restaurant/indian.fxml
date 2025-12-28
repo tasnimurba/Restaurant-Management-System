@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" style="-fx-background-color: #050505;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.restaurant.controller.IndianController">
+   <children>
+      <ImageView fitHeight="403.0" fitWidth="267.0" layoutX="76.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@8755508c64ce14492a4f622ed29762a2.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="441.0" layoutY="149.0" prefHeight="20.0" prefWidth="199.0" text="Malabar Fish Curry TK 800" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="439.0" layoutY="186.0" text=" Idli TK460" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="437.0" layoutY="252.0" text=" Masala Dosa TK 460" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="443.0" layoutY="220.0" text="Aloo Gobi TK 340" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="442.0" layoutY="285.0" text="Butter Chicken TK 880" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="441.0" layoutY="319.0" text="Dal Tadka TK 440" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="443.0" layoutY="74.0" text="Chana Masala TK 660" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="440.0" layoutY="112.0" text=" Pakora TK 300" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="441.0" layoutY="34.0" text="Tandoori Chicken TK 600" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="441.0" layoutY="353.0" text="Shahi Paneer TK 440" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="46.0" fitWidth="53.0" layoutX="615.0" layoutY="332.0" onMouseClicked="#home" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images%20(1).png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

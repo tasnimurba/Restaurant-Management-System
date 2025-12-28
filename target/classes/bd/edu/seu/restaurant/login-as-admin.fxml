@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.restaurant.controller.LoginAdminController">
+   <children>
+      <ImageView fitHeight="484.0" fitWidth="919.0" layoutY="-15.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@pngtree-minimalist-presentation-dark-textured-background-with-empty-black-plate-and-cutlery-image_13753913.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="adminNumberField" layoutX="432.0" layoutY="137.0" prefHeight="25.0" prefWidth="248.0" promptText="Enter your number" />
+      <PasswordField fx:id="adminPassField" layoutX="430.0" layoutY="205.0" prefHeight="25.0" prefWidth="248.0" promptText="Password" />
+      <Label layoutX="495.0" layoutY="95.0" text="Login as an admin" textFill="WHITE">
+         <font>
+            <Font name="Bodoni MT Condensed" size="22.0" />
+         </font></Label>
+      <Button layoutX="506.0" layoutY="281.0" mnemonicParsing="false" onAction="#adminLogin" text="Login To See Info" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.effect.Light.Distant?>
+<?import javafx.scene.effect.Lighting?>
+<?import javafx.scene.effect.Shadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" style="-fx-background-color: #000000;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.restaurant.controller.FrontController">
+   <children>
+      <ToolBar layoutX="-2.0" layoutY="-4.0" nodeOrientation="RIGHT_TO_LEFT" prefHeight="40.0" prefWidth="700.0" style="-fx-background-color: #000000;">
+        <items>
+            <Button mnemonicParsing="false" onMouseClicked="#services" style="-fx-background-color: #FFC300;" text="Services">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#menu" style="-fx-background-color: #FFC300;" text="Menu">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#home" style="-fx-background-color: #FFC300;" text="Home">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+        </items>
+      </ToolBar>
+      <Label layoutX="493.0" layoutY="84.0" text="Enjoy Our " textFill="#c08888">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="519.0" layoutY="125.0" text="Delicious Meal" textFill="#c08888">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="504.0" layoutY="168.0" mnemonicParsing="false" onMouseClicked="#loginToBook" style="-fx-background-color: #FFC300;" text="Login To Book A Table">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font></Button>
+      <Button layoutX="503.0" layoutY="231.0" mnemonicParsing="false" onMouseClicked="#loginAsAdmin" prefHeight="13.0" prefWidth="162.0" style="-fx-background-color: #FFC300;" text="Login as an administrator">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font></Button>
+      <Label layoutX="507.0" layoutY="333.0" text="Do not have an account?">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Button layoutX="553.0" layoutY="353.0" mnemonicParsing="false" onMouseClicked="#sign" text="Sign Up">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <ImageView fitHeight="401.0" fitWidth="455.0" layoutX="-1.0" layoutY="-2.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@istockphoto-1169868287-612x612.jpg" />
+         </image>
+         <effect>
+            <ColorAdjust brightness="0.02" contrast="0.08" saturation="0.28" />
+         </effect>
+      </ImageView>
+      <Label layoutX="250.0" layoutY="33.0" prefHeight="27.0" prefWidth="175.0" text="FLAVOR FUSION " textFill="WHITE">
+         <font>
+            <Font name="Book Antiqua Bold" size="19.0" />
+         </font>
+      </Label>
+   </children>
+   <effect>
+      <Lighting>
+         <bumpInput>
+            <Shadow />
+         </bumpInput>
+         <light>
+            <Light.Distant />
+         </light>
+      </Lighting>
+   </effect>
+</AnchorPane>

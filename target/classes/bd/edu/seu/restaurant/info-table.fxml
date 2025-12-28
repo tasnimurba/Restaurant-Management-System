@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.restaurant.controller.InfoTableController">
+   <children>
+      <ImageView fitHeight="561.0" fitWidth="924.0" layoutX="-72.0" layoutY="-114.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@52ff401df7f40fac0478f3dba0dace93.jpg" />
+         </image>
+      </ImageView>
+      <TableView fx:id="infoTable" layoutX="-1.0" layoutY="-1.0" prefHeight="376.0" prefWidth="681.0" style="-fx-background-color: #f1f1cd;">
+        <columns>
+          <TableColumn fx:id="nameColumn" prefWidth="102.66665649414062" text="name" />
+            <TableColumn fx:id="numberColumn" prefWidth="112.888916015625" text="number" />
+            <TableColumn fx:id="qualityColumn" minWidth="0.0" prefWidth="77.111083984375" text="quality" />
+            <TableColumn fx:id="quantityColumn" prefWidth="127.33334350585938" text="quantity" />
+            <TableColumn fx:id="priceColumn" prefWidth="133.77777099609375" text="price" />
+            <TableColumn fx:id="dateColumn" prefWidth="122.66664632161462" text="Date" />
+        </columns>
+      </TableView>
+      <ImageView fitHeight="43.0" fitWidth="52.0" layoutX="393.0" layoutY="376.0" onMouseClicked="#home" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images%20(1).png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
